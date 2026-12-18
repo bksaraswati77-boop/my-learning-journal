@@ -1,0 +1,136 @@
+/* General page design */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f5f0e8;
+    color: #333;
+}
+
+/* Header */
+header {
+    background-color: #49352d;
+    color: white;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+/* Main content */
+main {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Welcome section */
+.welcome {
+    background-color: #e8d8c3;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Note section */
+.note-section,
+.saved-notes {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    margin-bottom: 30px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+h2 {
+    color: #49352d;
+}
+
+/* Form labels */
+label {
+    display: block;
+    margin-top: 18px;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+/* Input fields */
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+/* Save button */
+button {
+    background-color: #795548;
+    color: white;
+    border: none;
+    padding: 14px 22px;
+    border-radius: 6px;
+    margin-top: 20px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #49352d;
+}
+
+/* Previous notes */
+.note-card {
+    background-color: #f5f0e8;
+    padding: 20px;
+    border-left: 5px solid #795548;
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.note-card h3 {
+    color: #49352d;
+}
+
+.note-card p {
+    line-height: 1.6;
+}
+
+/* Footer */
+footer {
+    background-color: #49352d;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Mobile-friendly design */
+@media (max-width: 600px) {
+    main {
+        padding: 12px;
+    }
+
+    .note-section,
+    .saved-notes {
+        padding: 18px;
+    }
+
+    header h1 {
+        font-size: 24px;
+    }
+}

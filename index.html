@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Learning Journal</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>My Learning Journal 📚</h1>
+        <p>My daily learning journey</p>
+    </header>
+
+    <main>
+
+        <section class="welcome">
+            <h2>Welcome Back, Saraswati! 🌷</h2>
+            <p>Every day is an opportunity to learn something new.</p>
+        </section>
+
+        <section class="note-section">
+
+            <h2>Write Today's Learning Note</h2>
+
+            <form id="noteForm">
+
+                <label for="noteDate">Date:</label>
+                <input type="date" id="noteDate" required>
+
+                <label for="subject">Subject:</label>
+                <select id="subject" required>
+                    <option value="">Choose a subject</option>
+                    <option>Python</option>
+                    <option>HTML</option>
+                    <option>CSS</option>
+                    <option>JavaScript</option>
+                    <option>Excel</option>
+                    <option>Other</option>
+                </select>
+
+                <label for="topic">Topic Learned:</label>
+                <input type="text" id="topic" placeholder="What did you study?" required>
+
+                <label for="learning">What did I learn today?</label>
+                <textarea id="learning" placeholder="Write what you learned..." required></textarea>
+
+                <label for="difficulties">What did I find difficult?</label>
+                <textarea id="difficulties" placeholder="Write your challenges..."></textarea>
+
+                <label for="practice">What should I practise next?</label>
+                <textarea id="practice" placeholder="Write your next steps..."></textarea>
+
+                <button type="submit">Save My Note 💾</button>
+
+            </form>
+
+        </section>
+
+        <section class="saved-notes">
+            <h2>My Previous Learning Notes</h2>
+            <div id="notesContainer"></div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Keep learning, keep growing! 🌱</p>
+        <p>Created by Saraswati BK</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
